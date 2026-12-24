@@ -1,4 +1,4 @@
-class LionFighter extends SpriteCatFighter;
+class Lion extends Cat;
 
 defaultproperties
 {

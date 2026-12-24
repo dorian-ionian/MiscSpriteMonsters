@@ -1,9 +1,9 @@
 //=============================================================================
-// Sprite cat display. Client-side actor that draws the SpriteCatFighter frames on a static quad,
+// Cat display. Client-side actor that draws the Cat frames on a static quad,
 // the same way DoomPawns' DPawnDisplay does. It faces the local camera and swaps in the current frame as its skin.
 // Shared by every cat species.
 //=============================================================================
-class SpriteCatDisplay extends DPawnDisplay
+class CatDisplay extends DPawnDisplay
 	Transient;
 
 // Height of the quad centre above the pawn's centre. Lifts the quad so its base meets the ground.
@@ -17,9 +17,9 @@ simulated function Tick(float DeltaTime)
 	local PlayerController PC;
 	local Texture Frame;
 	local int Relative, Octant, Index;
-	local SpriteCatFighter T;
+	local Cat T;
 
-	T = SpriteCatFighter(Renderer);
+	T = Cat(Renderer);
 	if (T == None)
 	{
 		Destroy();
