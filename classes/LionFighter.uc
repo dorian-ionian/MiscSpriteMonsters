@@ -1,0 +1,43 @@
+class LionFighter extends SpriteCatFighter;
+
+defaultproperties
+{
+	Frames(0)=Texture'MiscSpriteMonsters.Lion.LN000'
+	Frames(1)=Texture'MiscSpriteMonsters.Lion.LN001'
+	Frames(2)=Texture'MiscSpriteMonsters.Lion.LN002'
+	Frames(3)=Texture'MiscSpriteMonsters.Lion.LN003'
+	Frames(4)=Texture'MiscSpriteMonsters.Lion.LN004'
+	Frames(5)=Texture'MiscSpriteMonsters.Lion.LN005'
+	Frames(6)=Texture'MiscSpriteMonsters.Lion.LN006'
+	Frames(7)=Texture'MiscSpriteMonsters.Lion.LN007'
+	Frames(8)=Texture'MiscSpriteMonsters.Lion.LN008'
+	Frames(9)=Texture'MiscSpriteMonsters.Lion.LN009'
+	Frames(10)=Texture'MiscSpriteMonsters.Lion.LN010'
+	Frames(11)=Texture'MiscSpriteMonsters.Lion.LN011'
+	Frames(12)=Texture'MiscSpriteMonsters.Lion.LN012'
+	Frames(13)=Texture'MiscSpriteMonsters.Lion.LN013'
+	Frames(14)=Texture'MiscSpriteMonsters.Lion.LN014'
+	Frames(15)=Texture'MiscSpriteMonsters.Lion.LN015'
+	Frames(16)=Texture'MiscSpriteMonsters.Lion.LN016'
+	Frames(17)=Texture'MiscSpriteMonsters.Lion.LN017'
+	Frames(18)=Texture'MiscSpriteMonsters.Lion.LN018'
+	Frames(19)=Texture'MiscSpriteMonsters.Lion.LN019'
+	Frames(20)=Texture'MiscSpriteMonsters.Lion.LN020'
+	Frames(21)=Texture'MiscSpriteMonsters.Lion.LN021'
+	Frames(22)=Texture'MiscSpriteMonsters.Lion.LN022'
+	Frames(23)=Texture'MiscSpriteMonsters.Lion.LN023'
+	Frames(24)=Texture'MiscSpriteMonsters.Lion.LN024'
+	Frames(25)=Texture'MiscSpriteMonsters.Lion.LN025'
+	Frames(26)=Texture'MiscSpriteMonsters.Lion.LN026'
+	Frames(27)=Texture'MiscSpriteMonsters.Lion.LN027'
+	Frames(28)=Texture'MiscSpriteMonsters.Lion.LN028'
+	Frames(29)=Texture'MiscSpriteMonsters.Lion.LN029'
+	Frames(30)=Texture'MiscSpriteMonsters.Lion.LN030'
+	Frames(31)=Texture'MiscSpriteMonsters.Lion.LN031'
+	Health=260
+	GroundSpeed=320
+	CollisionRadius=36
+	CollisionHeight=48
+	MeleeRange=75
+	DeMeleeDamage=(Min=18,Max=18)
+}

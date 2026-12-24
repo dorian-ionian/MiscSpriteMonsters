@@ -1,8 +1,9 @@
 //=============================================================================
-// Tiger sprite display. Client-side actor that draws the TigerFighter frames on a static quad,
+// Sprite cat display. Client-side actor that draws the SpriteCatFighter frames on a static quad,
 // the same way DoomPawns' DPawnDisplay does. It faces the local camera and swaps in the current frame as its skin.
+// Shared by every cat species.
 //=============================================================================
-class TigerDisplay extends DPawnDisplay
+class SpriteCatDisplay extends DPawnDisplay
 	Transient;
 
 // Height of the quad centre above the pawn's centre. Lifts the quad so its base meets the ground.
@@ -16,9 +17,9 @@ simulated function Tick(float DeltaTime)
 	local PlayerController PC;
 	local Texture Frame;
 	local int Relative, Octant, Index;
-	local TigerFighter T;
+	local SpriteCatFighter T;
 
-	T = TigerFighter(Renderer);
+	T = SpriteCatFighter(Renderer);
 	if (T == None)
 	{
 		Destroy();
@@ -45,7 +46,7 @@ simulated function Tick(float DeltaTime)
 	{
 		PC.PlayerCalcView(ViewActor, CamLoc, CamRot);
 		FaceRot = rotator(CamLoc - T.Location);
-		// Angle of the tiger's facing away from the camera direction, 0 = facing the camera.
+		// Angle of the cat's facing away from the camera direction, 0 = facing the camera.
 		Relative = (T.Rotation.Yaw - FaceRot.Yaw) & 65535;
 		FaceRot.Pitch = 0;
 		FaceRot.Roll = 0;
