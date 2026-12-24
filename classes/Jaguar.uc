@@ -1,0 +1,45 @@
+class Jaguar extends Cat;
+
+defaultproperties
+{
+	Frames(0)=Texture'MiscSpriteMonsters.Jaguar.JG000'
+	Frames(1)=Texture'MiscSpriteMonsters.Jaguar.JG001'
+	Frames(2)=Texture'MiscSpriteMonsters.Jaguar.JG002'
+	Frames(3)=Texture'MiscSpriteMonsters.Jaguar.JG003'
+	Frames(4)=Texture'MiscSpriteMonsters.Jaguar.JG004'
+	Frames(5)=Texture'MiscSpriteMonsters.Jaguar.JG005'
+	Frames(6)=Texture'MiscSpriteMonsters.Jaguar.JG006'
+	Frames(7)=Texture'MiscSpriteMonsters.Jaguar.JG007'
+	Frames(8)=Texture'MiscSpriteMonsters.Jaguar.JG008'
+	Frames(9)=Texture'MiscSpriteMonsters.Jaguar.JG009'
+	Frames(10)=Texture'MiscSpriteMonsters.Jaguar.JG010'
+	Frames(11)=Texture'MiscSpriteMonsters.Jaguar.JG011'
+	Frames(12)=Texture'MiscSpriteMonsters.Jaguar.JG012'
+	Frames(13)=Texture'MiscSpriteMonsters.Jaguar.JG013'
+	Frames(14)=Texture'MiscSpriteMonsters.Jaguar.JG014'
+	Frames(15)=Texture'MiscSpriteMonsters.Jaguar.JG015'
+	Frames(16)=Texture'MiscSpriteMonsters.Jaguar.JG016'
+	Frames(17)=Texture'MiscSpriteMonsters.Jaguar.JG017'
+	Frames(18)=Texture'MiscSpriteMonsters.Jaguar.JG018'
+	Frames(19)=Texture'MiscSpriteMonsters.Jaguar.JG019'
+	Frames(20)=Texture'MiscSpriteMonsters.Jaguar.JG020'
+	Frames(21)=Texture'MiscSpriteMonsters.Jaguar.JG021'
+	Frames(22)=Texture'MiscSpriteMonsters.Jaguar.JG022'
+	Frames(23)=Texture'MiscSpriteMonsters.Jaguar.JG023'
+	Frames(24)=Texture'MiscSpriteMonsters.Jaguar.JG024'
+	Frames(25)=Texture'MiscSpriteMonsters.Jaguar.JG025'
+	Frames(26)=Texture'MiscSpriteMonsters.Jaguar.JG026'
+	Frames(27)=Texture'MiscSpriteMonsters.Jaguar.JG027'
+	Frames(28)=Texture'MiscSpriteMonsters.Jaguar.JG028'
+	Frames(29)=Texture'MiscSpriteMonsters.Jaguar.JG029'
+	Frames(30)=Texture'MiscSpriteMonsters.Jaguar.JG030'
+	Frames(31)=Texture'MiscSpriteMonsters.Jaguar.JG031'
+	Health=200
+	GroundSpeed=340
+	CollisionRadius=32
+	CollisionHeight=42
+	MeleeRange=70
+	DeMeleeDamage=(Min=16,Max=16)
+	SndVoice=Sound'MiscSpriteMonsters.CatSounds.Cat06'
+	SndAttack=Sound'MiscSpriteMonsters.CatSounds.Jaguar01'
+}

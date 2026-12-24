@@ -24,6 +24,10 @@ var bool bLoopAnim, bHoldLast;
 var bool bMelee;
 var float ChatterTime;
 
+// Each species sets its own idle call and attack growl.
+var sound SndVoice;
+var sound SndAttack;
+
 replication
 {
 	unreliable if (Role == ROLE_Authority)
@@ -37,7 +41,7 @@ simulated function PostBeginPlay()
 	SetDrawType(DT_None);
 	if (Role == ROLE_Authority)
 	{
-		PlaySound(sound'DoomPawns2k4.Baron.DSBRSSIT', SLOT_Talk);
+		PlaySound(SndVoice, SLOT_Talk);
 		SetFrameRange(0, 0, 1, true, SET_Idle, false);
 		ChatterTime = 3 + FRand() * 4;
 	}
@@ -87,7 +91,7 @@ simulated event Tick(float DeltaTime)
 			ChatterTime -= DeltaTime;
 			if (ChatterTime <= 0)
 			{
-				PlaySound(sound'DoomPawns2k4.Baron.DSBRSSIT', SLOT_Talk);
+				PlaySound(SndVoice, SLOT_Talk);
 				ChatterTime = 4 + FRand() * 4;
 			}
 		}
@@ -139,7 +143,7 @@ function float PlayMyAnim(name MyAnimName)
 	AnimChange = 2;
 	// One attack pose per octant, shown for half a second.
 	SetFrameRange(0, 0, 2, false, SET_Attack, false);
-	PlaySound(sound'DoomPawns2k4.Imp.DSSLOP', SLOT_Talk);
+	PlaySound(SndAttack, SLOT_Talk);
 	// The hit lands halfway through the attack pose.
 	CallTimer(0.25, false);
 	return 0.5;
@@ -187,6 +191,8 @@ defaultproperties
 	CollisionHeight=44
 	DrawScale=1.0
 	FrameDelay=0.1
+	SndVoice=Sound'DoomPawns2k4.Baron.DSBRSSIT'
+	SndAttack=Sound'DoomPawns2k4.Imp.DSSLOP'
 	HitSound1=Sound'DoomPawns2k4.Imp.DSDMPAIN'
 	HitSound2=Sound'DoomPawns2k4.Imp.DSDMPAIN'
 	Die=Sound'DoomPawns2k4.Baron.DSBRSDTH'

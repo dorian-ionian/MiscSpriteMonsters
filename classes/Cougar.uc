@@ -1,0 +1,45 @@
+class Cougar extends Cat;
+
+defaultproperties
+{
+	Frames(0)=Texture'MiscSpriteMonsters.Cougar.CG000'
+	Frames(1)=Texture'MiscSpriteMonsters.Cougar.CG001'
+	Frames(2)=Texture'MiscSpriteMonsters.Cougar.CG002'
+	Frames(3)=Texture'MiscSpriteMonsters.Cougar.CG003'
+	Frames(4)=Texture'MiscSpriteMonsters.Cougar.CG004'
+	Frames(5)=Texture'MiscSpriteMonsters.Cougar.CG005'
+	Frames(6)=Texture'MiscSpriteMonsters.Cougar.CG006'
+	Frames(7)=Texture'MiscSpriteMonsters.Cougar.CG007'
+	Frames(8)=Texture'MiscSpriteMonsters.Cougar.CG008'
+	Frames(9)=Texture'MiscSpriteMonsters.Cougar.CG009'
+	Frames(10)=Texture'MiscSpriteMonsters.Cougar.CG010'
+	Frames(11)=Texture'MiscSpriteMonsters.Cougar.CG011'
+	Frames(12)=Texture'MiscSpriteMonsters.Cougar.CG012'
+	Frames(13)=Texture'MiscSpriteMonsters.Cougar.CG013'
+	Frames(14)=Texture'MiscSpriteMonsters.Cougar.CG014'
+	Frames(15)=Texture'MiscSpriteMonsters.Cougar.CG015'
+	Frames(16)=Texture'MiscSpriteMonsters.Cougar.CG016'
+	Frames(17)=Texture'MiscSpriteMonsters.Cougar.CG017'
+	Frames(18)=Texture'MiscSpriteMonsters.Cougar.CG018'
+	Frames(19)=Texture'MiscSpriteMonsters.Cougar.CG019'
+	Frames(20)=Texture'MiscSpriteMonsters.Cougar.CG020'
+	Frames(21)=Texture'MiscSpriteMonsters.Cougar.CG021'
+	Frames(22)=Texture'MiscSpriteMonsters.Cougar.CG022'
+	Frames(23)=Texture'MiscSpriteMonsters.Cougar.CG023'
+	Frames(24)=Texture'MiscSpriteMonsters.Cougar.CG024'
+	Frames(25)=Texture'MiscSpriteMonsters.Cougar.CG025'
+	Frames(26)=Texture'MiscSpriteMonsters.Cougar.CG026'
+	Frames(27)=Texture'MiscSpriteMonsters.Cougar.CG027'
+	Frames(28)=Texture'MiscSpriteMonsters.Cougar.CG028'
+	Frames(29)=Texture'MiscSpriteMonsters.Cougar.CG029'
+	Frames(30)=Texture'MiscSpriteMonsters.Cougar.CG030'
+	Frames(31)=Texture'MiscSpriteMonsters.Cougar.CG031'
+	Health=220
+	GroundSpeed=340
+	CollisionRadius=34
+	CollisionHeight=44
+	MeleeRange=72
+	DeMeleeDamage=(Min=16,Max=16)
+	SndVoice=Sound'MiscSpriteMonsters.CatSounds.Cat03'
+	SndAttack=Sound'MiscSpriteMonsters.CatSounds.Cat08'
+}

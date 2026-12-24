@@ -1,0 +1,45 @@
+class Bobcat extends Cat;
+
+defaultproperties
+{
+	Frames(0)=Texture'MiscSpriteMonsters.Bobcat.BC000'
+	Frames(1)=Texture'MiscSpriteMonsters.Bobcat.BC001'
+	Frames(2)=Texture'MiscSpriteMonsters.Bobcat.BC002'
+	Frames(3)=Texture'MiscSpriteMonsters.Bobcat.BC003'
+	Frames(4)=Texture'MiscSpriteMonsters.Bobcat.BC004'
+	Frames(5)=Texture'MiscSpriteMonsters.Bobcat.BC005'
+	Frames(6)=Texture'MiscSpriteMonsters.Bobcat.BC006'
+	Frames(7)=Texture'MiscSpriteMonsters.Bobcat.BC007'
+	Frames(8)=Texture'MiscSpriteMonsters.Bobcat.BC008'
+	Frames(9)=Texture'MiscSpriteMonsters.Bobcat.BC009'
+	Frames(10)=Texture'MiscSpriteMonsters.Bobcat.BC010'
+	Frames(11)=Texture'MiscSpriteMonsters.Bobcat.BC011'
+	Frames(12)=Texture'MiscSpriteMonsters.Bobcat.BC012'
+	Frames(13)=Texture'MiscSpriteMonsters.Bobcat.BC013'
+	Frames(14)=Texture'MiscSpriteMonsters.Bobcat.BC014'
+	Frames(15)=Texture'MiscSpriteMonsters.Bobcat.BC015'
+	Frames(16)=Texture'MiscSpriteMonsters.Bobcat.BC016'
+	Frames(17)=Texture'MiscSpriteMonsters.Bobcat.BC017'
+	Frames(18)=Texture'MiscSpriteMonsters.Bobcat.BC018'
+	Frames(19)=Texture'MiscSpriteMonsters.Bobcat.BC019'
+	Frames(20)=Texture'MiscSpriteMonsters.Bobcat.BC020'
+	Frames(21)=Texture'MiscSpriteMonsters.Bobcat.BC021'
+	Frames(22)=Texture'MiscSpriteMonsters.Bobcat.BC022'
+	Frames(23)=Texture'MiscSpriteMonsters.Bobcat.BC023'
+	Frames(24)=Texture'MiscSpriteMonsters.Bobcat.BC024'
+	Frames(25)=Texture'MiscSpriteMonsters.Bobcat.BC025'
+	Frames(26)=Texture'MiscSpriteMonsters.Bobcat.BC026'
+	Frames(27)=Texture'MiscSpriteMonsters.Bobcat.BC027'
+	Frames(28)=Texture'MiscSpriteMonsters.Bobcat.BC028'
+	Frames(29)=Texture'MiscSpriteMonsters.Bobcat.BC029'
+	Frames(30)=Texture'MiscSpriteMonsters.Bobcat.BC030'
+	Frames(31)=Texture'MiscSpriteMonsters.Bobcat.BC031'
+	Health=120
+	GroundSpeed=330
+	CollisionRadius=26
+	CollisionHeight=36
+	MeleeRange=60
+	DeMeleeDamage=(Min=11,Max=11)
+	SndVoice=Sound'MiscSpriteMonsters.CatSounds.Cat01'
+	SndAttack=Sound'MiscSpriteMonsters.CatSounds.Wildcat02'
+}

@@ -1,0 +1,45 @@
+class Lynx extends Cat;
+
+defaultproperties
+{
+	Frames(0)=Texture'MiscSpriteMonsters.Lynx.LX000'
+	Frames(1)=Texture'MiscSpriteMonsters.Lynx.LX001'
+	Frames(2)=Texture'MiscSpriteMonsters.Lynx.LX002'
+	Frames(3)=Texture'MiscSpriteMonsters.Lynx.LX003'
+	Frames(4)=Texture'MiscSpriteMonsters.Lynx.LX004'
+	Frames(5)=Texture'MiscSpriteMonsters.Lynx.LX005'
+	Frames(6)=Texture'MiscSpriteMonsters.Lynx.LX006'
+	Frames(7)=Texture'MiscSpriteMonsters.Lynx.LX007'
+	Frames(8)=Texture'MiscSpriteMonsters.Lynx.LX008'
+	Frames(9)=Texture'MiscSpriteMonsters.Lynx.LX009'
+	Frames(10)=Texture'MiscSpriteMonsters.Lynx.LX010'
+	Frames(11)=Texture'MiscSpriteMonsters.Lynx.LX011'
+	Frames(12)=Texture'MiscSpriteMonsters.Lynx.LX012'
+	Frames(13)=Texture'MiscSpriteMonsters.Lynx.LX013'
+	Frames(14)=Texture'MiscSpriteMonsters.Lynx.LX014'
+	Frames(15)=Texture'MiscSpriteMonsters.Lynx.LX015'
+	Frames(16)=Texture'MiscSpriteMonsters.Lynx.LX016'
+	Frames(17)=Texture'MiscSpriteMonsters.Lynx.LX017'
+	Frames(18)=Texture'MiscSpriteMonsters.Lynx.LX018'
+	Frames(19)=Texture'MiscSpriteMonsters.Lynx.LX019'
+	Frames(20)=Texture'MiscSpriteMonsters.Lynx.LX020'
+	Frames(21)=Texture'MiscSpriteMonsters.Lynx.LX021'
+	Frames(22)=Texture'MiscSpriteMonsters.Lynx.LX022'
+	Frames(23)=Texture'MiscSpriteMonsters.Lynx.LX023'
+	Frames(24)=Texture'MiscSpriteMonsters.Lynx.LX024'
+	Frames(25)=Texture'MiscSpriteMonsters.Lynx.LX025'
+	Frames(26)=Texture'MiscSpriteMonsters.Lynx.LX026'
+	Frames(27)=Texture'MiscSpriteMonsters.Lynx.LX027'
+	Frames(28)=Texture'MiscSpriteMonsters.Lynx.LX028'
+	Frames(29)=Texture'MiscSpriteMonsters.Lynx.LX029'
+	Frames(30)=Texture'MiscSpriteMonsters.Lynx.LX030'
+	Frames(31)=Texture'MiscSpriteMonsters.Lynx.LX031'
+	Health=130
+	GroundSpeed=340
+	CollisionRadius=26
+	CollisionHeight=36
+	MeleeRange=60
+	DeMeleeDamage=(Min=12,Max=12)
+	SndVoice=Sound'MiscSpriteMonsters.CatSounds.Wildcat01'
+	SndAttack=Sound'MiscSpriteMonsters.CatSounds.Wildcat02'
+}

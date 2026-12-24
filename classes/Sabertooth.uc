@@ -1,0 +1,45 @@
+class Sabertooth extends Cat;
+
+defaultproperties
+{
+	Frames(0)=Texture'MiscSpriteMonsters.Sabertooth.ST000'
+	Frames(1)=Texture'MiscSpriteMonsters.Sabertooth.ST001'
+	Frames(2)=Texture'MiscSpriteMonsters.Sabertooth.ST002'
+	Frames(3)=Texture'MiscSpriteMonsters.Sabertooth.ST003'
+	Frames(4)=Texture'MiscSpriteMonsters.Sabertooth.ST004'
+	Frames(5)=Texture'MiscSpriteMonsters.Sabertooth.ST005'
+	Frames(6)=Texture'MiscSpriteMonsters.Sabertooth.ST006'
+	Frames(7)=Texture'MiscSpriteMonsters.Sabertooth.ST007'
+	Frames(8)=Texture'MiscSpriteMonsters.Sabertooth.ST008'
+	Frames(9)=Texture'MiscSpriteMonsters.Sabertooth.ST009'
+	Frames(10)=Texture'MiscSpriteMonsters.Sabertooth.ST010'
+	Frames(11)=Texture'MiscSpriteMonsters.Sabertooth.ST011'
+	Frames(12)=Texture'MiscSpriteMonsters.Sabertooth.ST012'
+	Frames(13)=Texture'MiscSpriteMonsters.Sabertooth.ST013'
+	Frames(14)=Texture'MiscSpriteMonsters.Sabertooth.ST014'
+	Frames(15)=Texture'MiscSpriteMonsters.Sabertooth.ST015'
+	Frames(16)=Texture'MiscSpriteMonsters.Sabertooth.ST016'
+	Frames(17)=Texture'MiscSpriteMonsters.Sabertooth.ST017'
+	Frames(18)=Texture'MiscSpriteMonsters.Sabertooth.ST018'
+	Frames(19)=Texture'MiscSpriteMonsters.Sabertooth.ST019'
+	Frames(20)=Texture'MiscSpriteMonsters.Sabertooth.ST020'
+	Frames(21)=Texture'MiscSpriteMonsters.Sabertooth.ST021'
+	Frames(22)=Texture'MiscSpriteMonsters.Sabertooth.ST022'
+	Frames(23)=Texture'MiscSpriteMonsters.Sabertooth.ST023'
+	Frames(24)=Texture'MiscSpriteMonsters.Sabertooth.ST024'
+	Frames(25)=Texture'MiscSpriteMonsters.Sabertooth.ST025'
+	Frames(26)=Texture'MiscSpriteMonsters.Sabertooth.ST026'
+	Frames(27)=Texture'MiscSpriteMonsters.Sabertooth.ST027'
+	Frames(28)=Texture'MiscSpriteMonsters.Sabertooth.ST028'
+	Frames(29)=Texture'MiscSpriteMonsters.Sabertooth.ST029'
+	Frames(30)=Texture'MiscSpriteMonsters.Sabertooth.ST030'
+	Frames(31)=Texture'MiscSpriteMonsters.Sabertooth.ST031'
+	Health=320
+	GroundSpeed=300
+	CollisionRadius=40
+	CollisionHeight=56
+	MeleeRange=85
+	DeMeleeDamage=(Min=26,Max=26)
+	SndVoice=Sound'MiscSpriteMonsters.CatSounds.Lion04'
+	SndAttack=Sound'MiscSpriteMonsters.CatSounds.Lion05'
+}

@@ -1,0 +1,45 @@
+class SnowLeopard extends Cat;
+
+defaultproperties
+{
+	Frames(0)=Texture'MiscSpriteMonsters.SnowLeopard.SL000'
+	Frames(1)=Texture'MiscSpriteMonsters.SnowLeopard.SL001'
+	Frames(2)=Texture'MiscSpriteMonsters.SnowLeopard.SL002'
+	Frames(3)=Texture'MiscSpriteMonsters.SnowLeopard.SL003'
+	Frames(4)=Texture'MiscSpriteMonsters.SnowLeopard.SL004'
+	Frames(5)=Texture'MiscSpriteMonsters.SnowLeopard.SL005'
+	Frames(6)=Texture'MiscSpriteMonsters.SnowLeopard.SL006'
+	Frames(7)=Texture'MiscSpriteMonsters.SnowLeopard.SL007'
+	Frames(8)=Texture'MiscSpriteMonsters.SnowLeopard.SL008'
+	Frames(9)=Texture'MiscSpriteMonsters.SnowLeopard.SL009'
+	Frames(10)=Texture'MiscSpriteMonsters.SnowLeopard.SL010'
+	Frames(11)=Texture'MiscSpriteMonsters.SnowLeopard.SL011'
+	Frames(12)=Texture'MiscSpriteMonsters.SnowLeopard.SL012'
+	Frames(13)=Texture'MiscSpriteMonsters.SnowLeopard.SL013'
+	Frames(14)=Texture'MiscSpriteMonsters.SnowLeopard.SL014'
+	Frames(15)=Texture'MiscSpriteMonsters.SnowLeopard.SL015'
+	Frames(16)=Texture'MiscSpriteMonsters.SnowLeopard.SL016'
+	Frames(17)=Texture'MiscSpriteMonsters.SnowLeopard.SL017'
+	Frames(18)=Texture'MiscSpriteMonsters.SnowLeopard.SL018'
+	Frames(19)=Texture'MiscSpriteMonsters.SnowLeopard.SL019'
+	Frames(20)=Texture'MiscSpriteMonsters.SnowLeopard.SL020'
+	Frames(21)=Texture'MiscSpriteMonsters.SnowLeopard.SL021'
+	Frames(22)=Texture'MiscSpriteMonsters.SnowLeopard.SL022'
+	Frames(23)=Texture'MiscSpriteMonsters.SnowLeopard.SL023'
+	Frames(24)=Texture'MiscSpriteMonsters.SnowLeopard.SL024'
+	Frames(25)=Texture'MiscSpriteMonsters.SnowLeopard.SL025'
+	Frames(26)=Texture'MiscSpriteMonsters.SnowLeopard.SL026'
+	Frames(27)=Texture'MiscSpriteMonsters.SnowLeopard.SL027'
+	Frames(28)=Texture'MiscSpriteMonsters.SnowLeopard.SL028'
+	Frames(29)=Texture'MiscSpriteMonsters.SnowLeopard.SL029'
+	Frames(30)=Texture'MiscSpriteMonsters.SnowLeopard.SL030'
+	Frames(31)=Texture'MiscSpriteMonsters.SnowLeopard.SL031'
+	Health=200
+	GroundSpeed=320
+	CollisionRadius=34
+	CollisionHeight=42
+	MeleeRange=70
+	DeMeleeDamage=(Min=16,Max=16)
+	SndVoice=Sound'MiscSpriteMonsters.CatSounds.Panther02'
+	SndAttack=Sound'MiscSpriteMonsters.CatSounds.Cat07'
+}

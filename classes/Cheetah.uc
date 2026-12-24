@@ -1,0 +1,45 @@
+class Cheetah extends Cat;
+
+defaultproperties
+{
+	Frames(0)=Texture'MiscSpriteMonsters.Cheetah.CH000'
+	Frames(1)=Texture'MiscSpriteMonsters.Cheetah.CH001'
+	Frames(2)=Texture'MiscSpriteMonsters.Cheetah.CH002'
+	Frames(3)=Texture'MiscSpriteMonsters.Cheetah.CH003'
+	Frames(4)=Texture'MiscSpriteMonsters.Cheetah.CH004'
+	Frames(5)=Texture'MiscSpriteMonsters.Cheetah.CH005'
+	Frames(6)=Texture'MiscSpriteMonsters.Cheetah.CH006'
+	Frames(7)=Texture'MiscSpriteMonsters.Cheetah.CH007'
+	Frames(8)=Texture'MiscSpriteMonsters.Cheetah.CH008'
+	Frames(9)=Texture'MiscSpriteMonsters.Cheetah.CH009'
+	Frames(10)=Texture'MiscSpriteMonsters.Cheetah.CH010'
+	Frames(11)=Texture'MiscSpriteMonsters.Cheetah.CH011'
+	Frames(12)=Texture'MiscSpriteMonsters.Cheetah.CH012'
+	Frames(13)=Texture'MiscSpriteMonsters.Cheetah.CH013'
+	Frames(14)=Texture'MiscSpriteMonsters.Cheetah.CH014'
+	Frames(15)=Texture'MiscSpriteMonsters.Cheetah.CH015'
+	Frames(16)=Texture'MiscSpriteMonsters.Cheetah.CH016'
+	Frames(17)=Texture'MiscSpriteMonsters.Cheetah.CH017'
+	Frames(18)=Texture'MiscSpriteMonsters.Cheetah.CH018'
+	Frames(19)=Texture'MiscSpriteMonsters.Cheetah.CH019'
+	Frames(20)=Texture'MiscSpriteMonsters.Cheetah.CH020'
+	Frames(21)=Texture'MiscSpriteMonsters.Cheetah.CH021'
+	Frames(22)=Texture'MiscSpriteMonsters.Cheetah.CH022'
+	Frames(23)=Texture'MiscSpriteMonsters.Cheetah.CH023'
+	Frames(24)=Texture'MiscSpriteMonsters.Cheetah.CH024'
+	Frames(25)=Texture'MiscSpriteMonsters.Cheetah.CH025'
+	Frames(26)=Texture'MiscSpriteMonsters.Cheetah.CH026'
+	Frames(27)=Texture'MiscSpriteMonsters.Cheetah.CH027'
+	Frames(28)=Texture'MiscSpriteMonsters.Cheetah.CH028'
+	Frames(29)=Texture'MiscSpriteMonsters.Cheetah.CH029'
+	Frames(30)=Texture'MiscSpriteMonsters.Cheetah.CH030'
+	Frames(31)=Texture'MiscSpriteMonsters.Cheetah.CH031'
+	Health=150
+	GroundSpeed=480
+	CollisionRadius=28
+	CollisionHeight=40
+	MeleeRange=65
+	DeMeleeDamage=(Min=12,Max=12)
+	SndVoice=Sound'MiscSpriteMonsters.CatSounds.Cat02'
+	SndAttack=Sound'MiscSpriteMonsters.CatSounds.Cat05'
+}

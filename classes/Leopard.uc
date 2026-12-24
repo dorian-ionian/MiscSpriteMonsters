@@ -1,0 +1,45 @@
+class Leopard extends Cat;
+
+defaultproperties
+{
+	Frames(0)=Texture'MiscSpriteMonsters.Leopard.LP000'
+	Frames(1)=Texture'MiscSpriteMonsters.Leopard.LP001'
+	Frames(2)=Texture'MiscSpriteMonsters.Leopard.LP002'
+	Frames(3)=Texture'MiscSpriteMonsters.Leopard.LP003'
+	Frames(4)=Texture'MiscSpriteMonsters.Leopard.LP004'
+	Frames(5)=Texture'MiscSpriteMonsters.Leopard.LP005'
+	Frames(6)=Texture'MiscSpriteMonsters.Leopard.LP006'
+	Frames(7)=Texture'MiscSpriteMonsters.Leopard.LP007'
+	Frames(8)=Texture'MiscSpriteMonsters.Leopard.LP008'
+	Frames(9)=Texture'MiscSpriteMonsters.Leopard.LP009'
+	Frames(10)=Texture'MiscSpriteMonsters.Leopard.LP010'
+	Frames(11)=Texture'MiscSpriteMonsters.Leopard.LP011'
+	Frames(12)=Texture'MiscSpriteMonsters.Leopard.LP012'
+	Frames(13)=Texture'MiscSpriteMonsters.Leopard.LP013'
+	Frames(14)=Texture'MiscSpriteMonsters.Leopard.LP014'
+	Frames(15)=Texture'MiscSpriteMonsters.Leopard.LP015'
+	Frames(16)=Texture'MiscSpriteMonsters.Leopard.LP016'
+	Frames(17)=Texture'MiscSpriteMonsters.Leopard.LP017'
+	Frames(18)=Texture'MiscSpriteMonsters.Leopard.LP018'
+	Frames(19)=Texture'MiscSpriteMonsters.Leopard.LP019'
+	Frames(20)=Texture'MiscSpriteMonsters.Leopard.LP020'
+	Frames(21)=Texture'MiscSpriteMonsters.Leopard.LP021'
+	Frames(22)=Texture'MiscSpriteMonsters.Leopard.LP022'
+	Frames(23)=Texture'MiscSpriteMonsters.Leopard.LP023'
+	Frames(24)=Texture'MiscSpriteMonsters.Leopard.LP024'
+	Frames(25)=Texture'MiscSpriteMonsters.Leopard.LP025'
+	Frames(26)=Texture'MiscSpriteMonsters.Leopard.LP026'
+	Frames(27)=Texture'MiscSpriteMonsters.Leopard.LP027'
+	Frames(28)=Texture'MiscSpriteMonsters.Leopard.LP028'
+	Frames(29)=Texture'MiscSpriteMonsters.Leopard.LP029'
+	Frames(30)=Texture'MiscSpriteMonsters.Leopard.LP030'
+	Frames(31)=Texture'MiscSpriteMonsters.Leopard.LP031'
+	Health=180
+	GroundSpeed=380
+	CollisionRadius=30
+	CollisionHeight=40
+	MeleeRange=70
+	DeMeleeDamage=(Min=14,Max=14)
+	SndVoice=Sound'MiscSpriteMonsters.CatSounds.Panther01'
+	SndAttack=Sound'MiscSpriteMonsters.CatSounds.Leopard01'
+}
