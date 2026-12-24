@@ -47,7 +47,9 @@ simulated function Tick(float DeltaTime)
 		PC.PlayerCalcView(ViewActor, CamLoc, CamRot);
 		FaceRot = rotator(CamLoc - T.Location);
 		// Angle of the cat's facing away from the camera direction, 0 = facing the camera.
-		Relative = (T.Rotation.Yaw - FaceRot.Yaw) & 65535;
+		// Reversed from the yaw difference: the side frames face screen-left, so a cat turned
+		// towards screen-right must use the mirrored octants 5-7.
+		Relative = (FaceRot.Yaw - T.Rotation.Yaw) & 65535;
 		FaceRot.Pitch = 0;
 		FaceRot.Roll = 0;
 		SetRotation(FaceRot);
