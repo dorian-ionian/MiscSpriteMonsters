@@ -40,6 +40,6 @@ defaultproperties
 	CollisionHeight=56
 	MeleeRange=85
 	DeMeleeDamage=(Min=26,Max=26)
-	SndVoice=Sound'MiscSpriteMonsters.CatSounds.Lion04'
-	SndAttack=Sound'MiscSpriteMonsters.CatSounds.Lion05'
+	SndVoice=Sound'MiscSpriteMonsters.CatSounds.SabertoothVoice'
+	SndAttack=Sound'MiscSpriteMonsters.CatSounds.SabertoothAttack'
 }
