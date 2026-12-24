@@ -1,0 +1,11 @@
+*.u
+*.u.old
+*.uz2
+*.u.uz2
+*.log
+*.bak*
+make_*_tmp.ini
+Thumbs.db
+Desktop.ini
+*.sln
+*.user
