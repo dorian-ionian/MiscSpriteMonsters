@@ -36,6 +36,18 @@ replication
 
 simulated function PostBeginPlay()
 {
+	// The engine only gives controllers to pawns placed at level startup. Cats spawned during play
+	// (e.g. by DorianMonsterSpawner) would have no controller, so bots ignore them. Create it here,
+	// before DoomPawns checks for one, and mirror the engine's skill setup.
+	if (Level.NetMode != NM_Client && !Level.bStartUp && Controller == None && ControllerClass != None)
+	{
+		Controller = Spawn(ControllerClass);
+		if (Controller != None)
+		{
+			Controller.Possess(self);
+			AIController(Controller).Skill += SkillModifier;
+		}
+	}
 	Super.PostBeginPlay();
 	// The visible body is the Render display quad (CatDisplay), so the pawn's own draw is hidden.
 	SetDrawType(DT_None);
