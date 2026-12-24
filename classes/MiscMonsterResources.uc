@@ -334,14 +334,6 @@ class MiscMonsterResources extends Info;
 #exec TEXTURE IMPORT NAME=ST031 FILE=Textures\ST031.tga GROUP=Sabertooth ALPHA=1 MASKED=1 MIPS=0
 
 // Sounds: each species' idle call and attack growl.
-#exec AUDIO IMPORT NAME=Cat01 FILE=Sounds\Cat01.wav GROUP=CatSounds
-#exec AUDIO IMPORT NAME=Cat02 FILE=Sounds\Cat02.wav GROUP=CatSounds
-#exec AUDIO IMPORT NAME=Cat03 FILE=Sounds\Cat03.wav GROUP=CatSounds
-#exec AUDIO IMPORT NAME=Cat04 FILE=Sounds\Cat04.wav GROUP=CatSounds
-#exec AUDIO IMPORT NAME=Cat05 FILE=Sounds\Cat05.wav GROUP=CatSounds
-#exec AUDIO IMPORT NAME=Cat06 FILE=Sounds\Cat06.wav GROUP=CatSounds
-#exec AUDIO IMPORT NAME=Cat07 FILE=Sounds\Cat07.wav GROUP=CatSounds
-#exec AUDIO IMPORT NAME=Cat08 FILE=Sounds\Cat08.wav GROUP=CatSounds
 #exec AUDIO IMPORT NAME=BobcatVoice FILE=Sounds\BobcatVoice.wav GROUP=CatSounds
 #exec AUDIO IMPORT NAME=BobcatAttack FILE=Sounds\BobcatAttack.wav GROUP=CatSounds
 #exec AUDIO IMPORT NAME=CheetahVoice FILE=Sounds\CheetahVoice.wav GROUP=CatSounds
@@ -362,17 +354,6 @@ class MiscMonsterResources extends Info;
 #exec AUDIO IMPORT NAME=SabertoothAttack FILE=Sounds\SabertoothAttack.wav GROUP=CatSounds
 #exec AUDIO IMPORT NAME=TigerVoice FILE=Sounds\TigerVoice.wav GROUP=CatSounds
 #exec AUDIO IMPORT NAME=TigerAttack FILE=Sounds\TigerAttack.wav GROUP=CatSounds
-#exec AUDIO IMPORT NAME=Jaguar01 FILE=Sounds\Jaguar01.wav GROUP=CatSounds
-#exec AUDIO IMPORT NAME=Leopard01 FILE=Sounds\Leopard01.wav GROUP=CatSounds
-#exec AUDIO IMPORT NAME=Panther01 FILE=Sounds\Panther01.wav GROUP=CatSounds
-#exec AUDIO IMPORT NAME=Panther02 FILE=Sounds\Panther02.wav GROUP=CatSounds
-#exec AUDIO IMPORT NAME=Tiger01 FILE=Sounds\Tiger01.wav GROUP=CatSounds
-#exec AUDIO IMPORT NAME=Wildcat01 FILE=Sounds\Wildcat01.wav GROUP=CatSounds
-#exec AUDIO IMPORT NAME=Wildcat02 FILE=Sounds\Wildcat02.wav GROUP=CatSounds
-#exec AUDIO IMPORT NAME=Lion01 FILE=Sounds\Lion01.wav GROUP=CatSounds
-#exec AUDIO IMPORT NAME=Lion04 FILE=Sounds\Lion04.wav GROUP=CatSounds
-#exec AUDIO IMPORT NAME=Lion05 FILE=Sounds\Lion05.wav GROUP=CatSounds
-#exec AUDIO IMPORT NAME=Lion06 FILE=Sounds\Lion06.wav GROUP=CatSounds
 #exec AUDIO IMPORT NAME=Aegis01 FILE=Sounds\Aegis01.wav GROUP=CatSounds
 #exec AUDIO IMPORT NAME=Aegis02 FILE=Sounds\Aegis02.wav GROUP=CatSounds
 #exec AUDIO IMPORT NAME=Volt01 FILE=Sounds\Volt01.wav GROUP=CatSounds
