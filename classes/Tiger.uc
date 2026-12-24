@@ -1,4 +1,4 @@
-class Tiger extends Cat;
+class Tiger extends MiscMonster;
 
 defaultproperties
 {

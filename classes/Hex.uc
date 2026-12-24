@@ -1,4 +1,4 @@
-class Hex extends Cat;
+class Hex extends MiscMonster;
 
 defaultproperties
 {

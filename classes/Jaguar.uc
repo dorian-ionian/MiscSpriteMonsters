@@ -1,4 +1,4 @@
-class Jaguar extends Cat;
+class Jaguar extends MiscMonster;
 
 defaultproperties
 {

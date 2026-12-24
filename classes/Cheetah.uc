@@ -1,4 +1,4 @@
-class Cheetah extends Cat;
+class Cheetah extends MiscMonster;
 
 defaultproperties
 {

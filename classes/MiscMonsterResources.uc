@@ -1,7 +1,7 @@
-class CatResources extends Info;
+class MiscMonsterResources extends Info;
 
-// Texture imports for every cat species. Each species has its own name prefix and GROUP.
-// Frame order matches Cat: 0-7 idle, 8-23 walk, 24-31 attack.
+// Texture imports for every monster species. Each species has its own name prefix and GROUP.
+// Frame order matches MiscMonster: 0-7 idle, 8-23 walk, 24-31 attack.
 
 #exec TEXTURE IMPORT NAME=TG000 FILE=Textures\TG000.tga GROUP=Tiger ALPHA=1 MASKED=1 MIPS=0
 #exec TEXTURE IMPORT NAME=TG001 FILE=Textures\TG001.tga GROUP=Tiger ALPHA=1 MASKED=1 MIPS=0

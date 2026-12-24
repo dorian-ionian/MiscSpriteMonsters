@@ -1,4 +1,4 @@
-class Leopard extends Cat;
+class Leopard extends MiscMonster;
 
 defaultproperties
 {

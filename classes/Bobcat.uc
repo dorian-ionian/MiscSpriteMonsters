@@ -1,4 +1,4 @@
-class Bobcat extends Cat;
+class Bobcat extends MiscMonster;
 
 defaultproperties
 {

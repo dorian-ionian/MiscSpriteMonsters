@@ -1,4 +1,4 @@
-class SnowLeopard extends Cat;
+class SnowLeopard extends MiscMonster;
 
 defaultproperties
 {

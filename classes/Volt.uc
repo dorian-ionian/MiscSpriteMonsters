@@ -1,4 +1,4 @@
-class Volt extends Cat;
+class Volt extends MiscMonster;
 
 defaultproperties
 {

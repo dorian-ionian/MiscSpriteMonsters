@@ -1,4 +1,4 @@
-class Cougar extends Cat;
+class Cougar extends MiscMonster;
 
 defaultproperties
 {

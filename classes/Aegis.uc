@@ -1,4 +1,4 @@
-class Aegis extends Cat;
+class Aegis extends MiscMonster;
 
 defaultproperties
 {

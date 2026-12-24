@@ -1,9 +1,9 @@
 //=============================================================================
-// Cat display. Client-side actor that draws the Cat frames on a static quad,
+// Monster display. Client-side actor that draws the MiscMonster frames on a static quad,
 // the same way DoomPawns' DPawnDisplay does. It faces the local camera and swaps in the current frame as its skin.
-// Shared by every cat species.
+// Shared by every monster species in this package.
 //=============================================================================
-class CatDisplay extends DPawnDisplay
+class MiscMonsterDisplay extends DPawnDisplay
 	Transient;
 
 // Height of the quad centre above the pawn's centre. Lifts the quad so its base meets the ground.
@@ -17,9 +17,9 @@ simulated function Tick(float DeltaTime)
 	local PlayerController PC;
 	local Texture Frame;
 	local int Relative, Octant, Index;
-	local Cat T;
+	local MiscMonster T;
 
-	T = Cat(Renderer);
+	T = MiscMonster(Renderer);
 	if (T == None)
 	{
 		Destroy();

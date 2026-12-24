@@ -1,4 +1,4 @@
-class Sabertooth extends Cat;
+class Sabertooth extends MiscMonster;
 
 defaultproperties
 {

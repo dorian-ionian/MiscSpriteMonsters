@@ -1,7 +1,7 @@
-class Cat extends DoomPawns;
+class MiscMonster extends DoomPawns;
 
-// Shared base for the cat monsters. Each species subclass sets its own Frames[] and stats.
-// The CatDisplay (RenderingClass) draws the frames; the server picks the animation set and advances AnimFrame.
+// Shared base for the sprite animal and hero monsters. Each species subclass sets its own Frames[] and stats.
+// The MiscMonsterDisplay (RenderingClass) draws the frames; the server picks the animation set and advances AnimFrame.
 // Frame layout (octant 0 = facing the camera, 4 = back, 5-7 mirrors of 3-1):
 //   Idle   0-7   one pose per octant
 //   Walk   8-23  two steps per octant: 8 + Octant * 2 + AnimFrame
@@ -49,7 +49,7 @@ simulated function PostBeginPlay()
 		}
 	}
 	Super.PostBeginPlay();
-	// The visible body is the Render display quad (CatDisplay), so the pawn's own draw is hidden.
+	// The visible body is the Render display quad (MiscMonsterDisplay), so the pawn's own draw is hidden.
 	SetDrawType(DT_None);
 	if (Role == ROLE_Authority)
 	{
@@ -190,7 +190,7 @@ event PlayDying(class<DamageType> DamageType, vector HitLoc)
 
 defaultproperties
 {
-	RenderingClass=Class'MiscSpriteMonsters.CatDisplay'
+	RenderingClass=Class'MiscSpriteMonsters.MiscMonsterDisplay'
 	bCarcassMe=False
 	Health=200
 	MeleeRange=70

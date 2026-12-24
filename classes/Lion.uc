@@ -1,4 +1,4 @@
-class Lion extends Cat;
+class Lion extends MiscMonster;
 
 defaultproperties
 {

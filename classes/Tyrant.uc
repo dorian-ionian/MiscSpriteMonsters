@@ -1,4 +1,4 @@
-class Tyrant extends Cat;
+class Tyrant extends MiscMonster;
 
 defaultproperties
 {

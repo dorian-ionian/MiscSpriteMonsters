@@ -1,4 +1,4 @@
-class Lynx extends Cat;
+class Lynx extends MiscMonster;
 
 defaultproperties
 {
