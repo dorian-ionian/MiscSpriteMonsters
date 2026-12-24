@@ -1,0 +1,45 @@
+class Tyrant extends Cat;
+
+defaultproperties
+{
+	Frames(0)=Texture'MiscSpriteMonsters.Tyrant.TY000'
+	Frames(1)=Texture'MiscSpriteMonsters.Tyrant.TY001'
+	Frames(2)=Texture'MiscSpriteMonsters.Tyrant.TY002'
+	Frames(3)=Texture'MiscSpriteMonsters.Tyrant.TY003'
+	Frames(4)=Texture'MiscSpriteMonsters.Tyrant.TY004'
+	Frames(5)=Texture'MiscSpriteMonsters.Tyrant.TY005'
+	Frames(6)=Texture'MiscSpriteMonsters.Tyrant.TY006'
+	Frames(7)=Texture'MiscSpriteMonsters.Tyrant.TY007'
+	Frames(8)=Texture'MiscSpriteMonsters.Tyrant.TY008'
+	Frames(9)=Texture'MiscSpriteMonsters.Tyrant.TY009'
+	Frames(10)=Texture'MiscSpriteMonsters.Tyrant.TY010'
+	Frames(11)=Texture'MiscSpriteMonsters.Tyrant.TY011'
+	Frames(12)=Texture'MiscSpriteMonsters.Tyrant.TY012'
+	Frames(13)=Texture'MiscSpriteMonsters.Tyrant.TY013'
+	Frames(14)=Texture'MiscSpriteMonsters.Tyrant.TY014'
+	Frames(15)=Texture'MiscSpriteMonsters.Tyrant.TY015'
+	Frames(16)=Texture'MiscSpriteMonsters.Tyrant.TY016'
+	Frames(17)=Texture'MiscSpriteMonsters.Tyrant.TY017'
+	Frames(18)=Texture'MiscSpriteMonsters.Tyrant.TY018'
+	Frames(19)=Texture'MiscSpriteMonsters.Tyrant.TY019'
+	Frames(20)=Texture'MiscSpriteMonsters.Tyrant.TY020'
+	Frames(21)=Texture'MiscSpriteMonsters.Tyrant.TY021'
+	Frames(22)=Texture'MiscSpriteMonsters.Tyrant.TY022'
+	Frames(23)=Texture'MiscSpriteMonsters.Tyrant.TY023'
+	Frames(24)=Texture'MiscSpriteMonsters.Tyrant.TY024'
+	Frames(25)=Texture'MiscSpriteMonsters.Tyrant.TY025'
+	Frames(26)=Texture'MiscSpriteMonsters.Tyrant.TY026'
+	Frames(27)=Texture'MiscSpriteMonsters.Tyrant.TY027'
+	Frames(28)=Texture'MiscSpriteMonsters.Tyrant.TY028'
+	Frames(29)=Texture'MiscSpriteMonsters.Tyrant.TY029'
+	Frames(30)=Texture'MiscSpriteMonsters.Tyrant.TY030'
+	Frames(31)=Texture'MiscSpriteMonsters.Tyrant.TY031'
+	Health=320
+	GroundSpeed=260
+	CollisionRadius=40
+	CollisionHeight=54
+	MeleeRange=85
+	DeMeleeDamage=(Min=25,Max=25)
+	SndVoice=Sound'MiscSpriteMonsters.CatSounds.Tyrant01'
+	SndAttack=Sound'MiscSpriteMonsters.CatSounds.Tyrant02'
+}

@@ -1,0 +1,45 @@
+class Aegis extends Cat;
+
+defaultproperties
+{
+	Frames(0)=Texture'MiscSpriteMonsters.Aegis.AG000'
+	Frames(1)=Texture'MiscSpriteMonsters.Aegis.AG001'
+	Frames(2)=Texture'MiscSpriteMonsters.Aegis.AG002'
+	Frames(3)=Texture'MiscSpriteMonsters.Aegis.AG003'
+	Frames(4)=Texture'MiscSpriteMonsters.Aegis.AG004'
+	Frames(5)=Texture'MiscSpriteMonsters.Aegis.AG005'
+	Frames(6)=Texture'MiscSpriteMonsters.Aegis.AG006'
+	Frames(7)=Texture'MiscSpriteMonsters.Aegis.AG007'
+	Frames(8)=Texture'MiscSpriteMonsters.Aegis.AG008'
+	Frames(9)=Texture'MiscSpriteMonsters.Aegis.AG009'
+	Frames(10)=Texture'MiscSpriteMonsters.Aegis.AG010'
+	Frames(11)=Texture'MiscSpriteMonsters.Aegis.AG011'
+	Frames(12)=Texture'MiscSpriteMonsters.Aegis.AG012'
+	Frames(13)=Texture'MiscSpriteMonsters.Aegis.AG013'
+	Frames(14)=Texture'MiscSpriteMonsters.Aegis.AG014'
+	Frames(15)=Texture'MiscSpriteMonsters.Aegis.AG015'
+	Frames(16)=Texture'MiscSpriteMonsters.Aegis.AG016'
+	Frames(17)=Texture'MiscSpriteMonsters.Aegis.AG017'
+	Frames(18)=Texture'MiscSpriteMonsters.Aegis.AG018'
+	Frames(19)=Texture'MiscSpriteMonsters.Aegis.AG019'
+	Frames(20)=Texture'MiscSpriteMonsters.Aegis.AG020'
+	Frames(21)=Texture'MiscSpriteMonsters.Aegis.AG021'
+	Frames(22)=Texture'MiscSpriteMonsters.Aegis.AG022'
+	Frames(23)=Texture'MiscSpriteMonsters.Aegis.AG023'
+	Frames(24)=Texture'MiscSpriteMonsters.Aegis.AG024'
+	Frames(25)=Texture'MiscSpriteMonsters.Aegis.AG025'
+	Frames(26)=Texture'MiscSpriteMonsters.Aegis.AG026'
+	Frames(27)=Texture'MiscSpriteMonsters.Aegis.AG027'
+	Frames(28)=Texture'MiscSpriteMonsters.Aegis.AG028'
+	Frames(29)=Texture'MiscSpriteMonsters.Aegis.AG029'
+	Frames(30)=Texture'MiscSpriteMonsters.Aegis.AG030'
+	Frames(31)=Texture'MiscSpriteMonsters.Aegis.AG031'
+	Health=240
+	GroundSpeed=300
+	CollisionRadius=34
+	CollisionHeight=48
+	MeleeRange=75
+	DeMeleeDamage=(Min=18,Max=18)
+	SndVoice=Sound'MiscSpriteMonsters.CatSounds.Aegis01'
+	SndAttack=Sound'MiscSpriteMonsters.CatSounds.Aegis02'
+}

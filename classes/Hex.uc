@@ -1,0 +1,45 @@
+class Hex extends Cat;
+
+defaultproperties
+{
+	Frames(0)=Texture'MiscSpriteMonsters.Hex.HX000'
+	Frames(1)=Texture'MiscSpriteMonsters.Hex.HX001'
+	Frames(2)=Texture'MiscSpriteMonsters.Hex.HX002'
+	Frames(3)=Texture'MiscSpriteMonsters.Hex.HX003'
+	Frames(4)=Texture'MiscSpriteMonsters.Hex.HX004'
+	Frames(5)=Texture'MiscSpriteMonsters.Hex.HX005'
+	Frames(6)=Texture'MiscSpriteMonsters.Hex.HX006'
+	Frames(7)=Texture'MiscSpriteMonsters.Hex.HX007'
+	Frames(8)=Texture'MiscSpriteMonsters.Hex.HX008'
+	Frames(9)=Texture'MiscSpriteMonsters.Hex.HX009'
+	Frames(10)=Texture'MiscSpriteMonsters.Hex.HX010'
+	Frames(11)=Texture'MiscSpriteMonsters.Hex.HX011'
+	Frames(12)=Texture'MiscSpriteMonsters.Hex.HX012'
+	Frames(13)=Texture'MiscSpriteMonsters.Hex.HX013'
+	Frames(14)=Texture'MiscSpriteMonsters.Hex.HX014'
+	Frames(15)=Texture'MiscSpriteMonsters.Hex.HX015'
+	Frames(16)=Texture'MiscSpriteMonsters.Hex.HX016'
+	Frames(17)=Texture'MiscSpriteMonsters.Hex.HX017'
+	Frames(18)=Texture'MiscSpriteMonsters.Hex.HX018'
+	Frames(19)=Texture'MiscSpriteMonsters.Hex.HX019'
+	Frames(20)=Texture'MiscSpriteMonsters.Hex.HX020'
+	Frames(21)=Texture'MiscSpriteMonsters.Hex.HX021'
+	Frames(22)=Texture'MiscSpriteMonsters.Hex.HX022'
+	Frames(23)=Texture'MiscSpriteMonsters.Hex.HX023'
+	Frames(24)=Texture'MiscSpriteMonsters.Hex.HX024'
+	Frames(25)=Texture'MiscSpriteMonsters.Hex.HX025'
+	Frames(26)=Texture'MiscSpriteMonsters.Hex.HX026'
+	Frames(27)=Texture'MiscSpriteMonsters.Hex.HX027'
+	Frames(28)=Texture'MiscSpriteMonsters.Hex.HX028'
+	Frames(29)=Texture'MiscSpriteMonsters.Hex.HX029'
+	Frames(30)=Texture'MiscSpriteMonsters.Hex.HX030'
+	Frames(31)=Texture'MiscSpriteMonsters.Hex.HX031'
+	Health=180
+	GroundSpeed=280
+	CollisionRadius=30
+	CollisionHeight=46
+	MeleeRange=90
+	DeMeleeDamage=(Min=14,Max=14)
+	SndVoice=Sound'MiscSpriteMonsters.CatSounds.Hex01'
+	SndAttack=Sound'MiscSpriteMonsters.CatSounds.Hex02'
+}

@@ -1,0 +1,45 @@
+class Volt extends Cat;
+
+defaultproperties
+{
+	Frames(0)=Texture'MiscSpriteMonsters.Volt.VL000'
+	Frames(1)=Texture'MiscSpriteMonsters.Volt.VL001'
+	Frames(2)=Texture'MiscSpriteMonsters.Volt.VL002'
+	Frames(3)=Texture'MiscSpriteMonsters.Volt.VL003'
+	Frames(4)=Texture'MiscSpriteMonsters.Volt.VL004'
+	Frames(5)=Texture'MiscSpriteMonsters.Volt.VL005'
+	Frames(6)=Texture'MiscSpriteMonsters.Volt.VL006'
+	Frames(7)=Texture'MiscSpriteMonsters.Volt.VL007'
+	Frames(8)=Texture'MiscSpriteMonsters.Volt.VL008'
+	Frames(9)=Texture'MiscSpriteMonsters.Volt.VL009'
+	Frames(10)=Texture'MiscSpriteMonsters.Volt.VL010'
+	Frames(11)=Texture'MiscSpriteMonsters.Volt.VL011'
+	Frames(12)=Texture'MiscSpriteMonsters.Volt.VL012'
+	Frames(13)=Texture'MiscSpriteMonsters.Volt.VL013'
+	Frames(14)=Texture'MiscSpriteMonsters.Volt.VL014'
+	Frames(15)=Texture'MiscSpriteMonsters.Volt.VL015'
+	Frames(16)=Texture'MiscSpriteMonsters.Volt.VL016'
+	Frames(17)=Texture'MiscSpriteMonsters.Volt.VL017'
+	Frames(18)=Texture'MiscSpriteMonsters.Volt.VL018'
+	Frames(19)=Texture'MiscSpriteMonsters.Volt.VL019'
+	Frames(20)=Texture'MiscSpriteMonsters.Volt.VL020'
+	Frames(21)=Texture'MiscSpriteMonsters.Volt.VL021'
+	Frames(22)=Texture'MiscSpriteMonsters.Volt.VL022'
+	Frames(23)=Texture'MiscSpriteMonsters.Volt.VL023'
+	Frames(24)=Texture'MiscSpriteMonsters.Volt.VL024'
+	Frames(25)=Texture'MiscSpriteMonsters.Volt.VL025'
+	Frames(26)=Texture'MiscSpriteMonsters.Volt.VL026'
+	Frames(27)=Texture'MiscSpriteMonsters.Volt.VL027'
+	Frames(28)=Texture'MiscSpriteMonsters.Volt.VL028'
+	Frames(29)=Texture'MiscSpriteMonsters.Volt.VL029'
+	Frames(30)=Texture'MiscSpriteMonsters.Volt.VL030'
+	Frames(31)=Texture'MiscSpriteMonsters.Volt.VL031'
+	Health=220
+	GroundSpeed=420
+	CollisionRadius=30
+	CollisionHeight=46
+	MeleeRange=70
+	DeMeleeDamage=(Min=16,Max=16)
+	SndVoice=Sound'MiscSpriteMonsters.CatSounds.Volt01'
+	SndAttack=Sound'MiscSpriteMonsters.CatSounds.Volt02'
+}
